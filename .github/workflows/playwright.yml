@@ -1,8 +1,8 @@
 name: Playwright Tests
 on:
   workflow_dispatch:
-  schedule:
-      - cron: '15 10 * * *' # Runs daily at 7:40 PM
+  # schedule:
+  #     - cron: '15 10 * * *' # Runs daily at 7:40 PM
 
   push:
     branches: [ main, master ]
